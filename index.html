@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Madar Technology Organization | Cybersecurity, AI & Innovation</title>
+  <meta name="description" content="Madar is a Saudi technology organization focused on cybersecurity, artificial intelligence, data, software engineering, education, research, and innovation." />
+  <meta name="theme-color" content="#070b18" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="canonical" href="https://madar.tech/" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Madar Technology Organization | Cybersecurity, AI & Innovation" />
+  <meta property="og:description" content="A Saudi technology organization focused on cybersecurity, AI, data, software, education, research and innovation." />
+  <meta property="og:image" content="https://madar.tech/assets/img/og-image.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_SA" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Madar Technology Organization | Cybersecurity, AI & Innovation" />
+  <meta name="twitter:description" content="A Saudi technology organization focused on cybersecurity, AI, data, software, education, research and innovation." />
+  <meta name="twitter:image" content="https://madar.tech/assets/img/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Madar Technology Organization",
+    "alternateName": "مدار للتقنية",
+    "description": "A Saudi technology organization focused on cybersecurity, artificial intelligence, data, software engineering, education, research, and innovation.",
+    "url": "https://madar.tech/",
+    "logo": "https://madar.tech/assets/img/favicon.png",
+    "founder": { "@type": "Person", "name": "Meshal Aljathmi" },
+    "areaServed": "Saudi Arabia",
+    "keywords": ["Cybersecurity", "Artificial Intelligence", "Data", "Software", "Saudi Arabia", "Technology Education"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <div class="bg-fx" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img class="loader-emblem" src="assets/img/logo-emblem.png" alt="" />
+      <div class="loader-word" data-i18n="loading">Madar</div>
+      <div class="loader-bar"><i></i></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Madar">
+        <img src="assets/img/logo-emblem.png" alt="Madar emblem" />
+        <span>Madar<span class="brand-sub" data-i18n="footer.org">Madar Technology Organization</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary"></nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="langBtn" type="button" title="العربية" aria-label="Switch language">EN</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme" title="Theme">
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="btn btn-primary" href="#join"><span data-i18n="nav.join">Join Madar</span></a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile"></nav>
+
+  <main id="main">
+    <!-- 1. HERO -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow a" aria-hidden="true"></div>
+      <div class="hero-glow b" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="hero.eyebrow">A Saudi technology organization</span>
+          <h1 data-i18n="hero.title">Madar Technology</h1>
+          <div class="subtitle" data-i18n="hero.subtitle">Turning Technical Knowledge into Real-World Impact</div>
+          <p class="desc" data-i18n="hero.desc">A Saudi technology organization focused on cybersecurity, artificial intelligence, data, software engineering, education, innovation, and building practical solutions for the future.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#about"><span data-i18n="hero.cta1">Explore Madar</span> <span class="arrow">→</span></a>
+            <a class="btn btn-ghost" href="#join"><span data-i18n="hero.cta2">Join Our Community</span> <span class="arrow">→</span></a>
+          </div>
+          <div class="hero-badges">
+            <div class="hero-badge"><b>135+</b><span data-i18n="stats.students">Students benefited</span></div>
+            <div class="hero-badge"><b>5+</b><span data-i18n="stats.projects">Advanced tech projects</span></div>
+            <div class="hero-badge"><b>15+</b><span data-i18n="stats.domains">Technology domains</span></div>
+          </div>
+        </div>
+        <div class="hero-emblem" aria-hidden="true">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="orbit"><img src="assets/img/logo-emblem.png" alt="" /></div>
+        </div>
+      </div>
+      <div class="hero-scroll"><span class="mouse"></span><span data-i18n="hero.scroll">Scroll down</span></div>
+    </section>
+
+    <!-- 2. STATS -->
+    <section class="section" id="stats">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow" data-i18n="stats.title">Madar Impact</span>
+          <h2 data-i18n="stats.subtitle">In numbers we know</h2>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">Who we are</span>
+          <h2 data-i18n="about.title">About Madar</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead" data-i18n="about.lead">Madar is not just a learning platform — it is a technology environment that brings people, knowledge, and projects together to create real impact.</p>
+            <p data-i18n="about.p1">Madar is a Saudi technology organization building an environment around technical education, cybersecurity, artificial intelligence, data, software development, cloud computing, IoT, technical project management, research, innovation, and community awareness.</p>
+            <p data-i18n="about.p2">We believe knowledge is incomplete without practice, and talent flourishes when connected to real-world projects.</p>
+            <div class="method" id="methodGrid"></div>
+          </div>
+          <div class="about-visual reveal" aria-hidden="true">
+            <div class="orb"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MISSION & VISION -->
+    <section class="section" id="mission">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="mission.eyebrow">Why we exist</span>
+          <h2 data-i18n="mission.title">Mission & Vision</h2>
+        </div>
+        <div class="mv-grid">
+          <div class="card mv-card vision reveal">
+            <span class="tag" data-i18n="mission.vision.t">Vision</span>
+            <h3 data-i18n="mission.vision.t">Vision</h3>
+            <p data-i18n="mission.vision.d">To become one of Saudi Arabia’s leading technology communities, empowering a generation capable of innovation, research, and solving real-world technological challenges.</p>
+          </div>
+          <div class="card mv-card mission reveal">
+            <span class="tag" data-i18n="mission.mission.t">Mission</span>
+            <h3 data-i18n="mission.mission.t">Mission</h3>
+            <p data-i18n="mission.mission.d">To create a technology environment where learning meets practice, talent meets real-world projects, and knowledge becomes measurable impact.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DOMAINS -->
+    <section class="section" id="domains">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="domains.eyebrow">Technology domains</span>
+          <h2 data-i18n="domains.title">What We Explore</h2>
+          <p class="lead" data-i18n="domains.desc">Domains we work in, learn, and build projects and initiatives around.</p>
+        </div>
+        <div class="domains-grid" id="domainsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. PROGRAMS -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="programs.eyebrow">What we offer</span>
+          <h2 data-i18n="programs.title">Programs & Education</h2>
+        </div>
+        <div class="program-grid">
+          <div class="card program-card reveal">
+            <span class="pill" data-i18n="programs.ehTitle">Ethical Hacking Program</span>
+            <h3 data-i18n="programs.ehTitle">Ethical Hacking Program</h3>
+            <p data-i18n="programs.ehDesc">The program introduced participants to ethical hacking, cybersecurity fundamentals, attack methodology, vulnerability discovery, reconnaissance, social engineering awareness, defensive thinking, and responsible cybersecurity practices.</p>
+            <div class="program-stat">
+              <span class="big">135+</span>
+              <span data-i18n="programs.ehStat">135+ students benefited</span>
+            </div>
+            <div class="program-pillars" id="programPillars"></div>
+          </div>
+          <div class="card program-card reveal" style="justify-content:center">
+            <h3 data-i18n="programs.ehWhy">Responsible by design</h3>
+            <p class="muted" data-i18n="programs.ehDesc">The program introduced participants to ethical hacking, cybersecurity fundamentals, attack methodology, vulnerability discovery, reconnaissance, social engineering awareness, defensive thinking, and responsible cybersecurity practices.</p>
+            <a class="btn btn-ghost" href="#projects" style="align-self:flex-start"><span data-i18n="programs.cta">Explore Programs</span> <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EH IMPACT -->
+    <section class="section" id="eh-impact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="ehImpact.eyebrow">What participants said</span>
+          <h2 data-i18n="ehImpact.title">Ethical Hacking Program Impact</h2>
+          <p class="lead" data-i18n="ehImpact.desc">We observed recurring themes across participant feedback — presented here honestly, without fabrication.</p>
+        </div>
+        <div class="eh-grid">
+          <div class="eh-themes reveal" id="ehThemes"></div>
+          <div class="eh-quotes reveal" id="ehQuotes"></div>
+          <div class="eh-marquee" id="ehMarquee" aria-hidden="true"></div>
+        </div>
+        <div class="eh-statement reveal" data-i18n="ehImpact.statement">135+ Learners. Real Feedback. Real Impact.</div>
+      </div>
+    </section>
+
+    <!-- 7b. VOLUNTEER CHANNELS -->
+    <section class="section" id="volunteer">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="volunteer.eyebrow">Educational volunteering</span>
+          <h2 data-i18n="volunteer.title">Our Student Volunteer Channels</h2>
+          <p class="lead" data-i18n="volunteer.desc">We provide free course explainers for computer-science majors.</p>
+        </div>
+        <div class="volunteer-grid" id="volunteerGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="projects.eyebrow">What we build</span>
+          <h2 data-i18n="projects.title">Our Projects</h2>
+          <p class="lead" data-i18n="projects.desc">Serious R&D projects — not just repository cards.</p>
+        </div>
+        <div class="filters reveal" id="projectFilters"></div>
+        <div class="projects-grid" id="projectsGrid"></div>
+        <p id="projectsEmpty" class="muted reveal" style="display:none" data-i18n="projects.empty">No projects match this filter.</p>
+      </div>
+    </section>
+
+    <!-- 9. STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="stack.eyebrow">Our toolkit</span>
+          <h2 data-i18n="stack.title">Technology Stack</h2>
+          <p class="lead" data-i18n="stack.desc">The technologies we build our projects and security solutions with.</p>
+        </div>
+        <div class="stack-grid reveal" id="stackGrid"></div>
+      </div>
+    </section>
+
+    <!-- 10. TEAM -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="team.eyebrow">Who is behind Madar</span>
+          <h2 data-i18n="team.title">The Madar Team</h2>
+          <p class="lead" data-i18n="team.desc">A multidisciplinary team of Saudi technical talent.</p>
+        </div>
+        <div class="filters reveal" id="teamFilters"></div>
+        <div id="teamContainer"></div>
+      </div>
+    </section>
+
+    <!-- 11. ACHIEVEMENTS -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="achievements.eyebrow">What we have done</span>
+          <h2 data-i18n="achievements.title">Achievements</h2>
+          <p class="lead" data-i18n="achievements.desc">Facts we stand behind — no exaggeration, no unverified claims.</p>
+        </div>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+    </section>
+
+    <!-- 12. FUTURE PROJECTS -->
+    <section class="section" id="future-projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="futureProjects.eyebrow">Future initiatives</span>
+          <h2 data-i18n="futureProjects.title">What Comes Next</h2>
+          <p class="lead" data-i18n="futureProjects.desc">Initiatives we are building or exploring — clearly labeled as planned or under exploration.</p>
+        </div>
+        <div class="future-grid" id="futureGrid"></div>
+      </div>
+    </section>
+
+    <!-- 13. FUTURE VISION -->
+    <section class="section" id="future">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="futureVision.eyebrow">Roadmap</span>
+          <h2 data-i18n="futureVision.title">The Future We Are Building</h2>
+          <p class="lead" data-i18n="futureVision.desc">An ambitious vision to grow from an educational and community initiative into a broader technology ecosystem. An aspirational roadmap, not a guaranteed schedule.</p>
+        </div>
+        <p class="roadmap-hint" data-i18n="futureVision.hint">اسحب أو مرّر لاستكشاف المحطات — انقر على أي سنة لعرض تفاصيلها</p>
+        <div class="roadmap-wrap">
+          <div class="roadmap reveal" id="roadmap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. COMMUNITY -->
+    <section class="section community" id="community">
+      <div class="container">
+        <div class="community-card reveal">
+          <span class="eyebrow" data-i18n="community.eyebrow">Community</span>
+          <h2 data-i18n="community.title">Technology Becomes Powerful When It Is Shared</h2>
+          <p data-i18n="community.desc">We believe in technical education, cybersecurity awareness, knowledge sharing, mentorship, teamwork, practical projects, student development, and responsible technology.</p>
+          <a class="btn btn-gold" href="https://t.me/mdr_Tech" target="_blank" rel="noopener"><span data-i18n="community.cta">Become Part of Madar</span> <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. JOIN -->
+    <section class="section" id="join">
+      <div class="container">
+        <div class="join-card reveal">
+          <span class="eyebrow" data-i18n="join.eyebrow">Join Madar</span>
+          <h2 data-i18n="join.title">Build the Future With Us</h2>
+          <p data-i18n="join.desc">Whether you are passionate about cybersecurity, AI, data, software, design, research, or technology leadership — Madar is a place to learn, build, collaborate, and create impact.</p>
+          <a class="btn btn-primary" href="https://forms.gle/mDvixueEe8vL9P8j6" target="_blank" rel="noopener"><span data-i18n="join.cta">Join Madar</span> <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. CONTACT (info only — join form lives on the external Google Form) -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">We are listening</span>
+          <h2 data-i18n="contact.title">Contact Us</h2>
+          <p class="lead" data-i18n="contact.desc">Have a question, an idea, or want to join? Reach out.</p>
+        </div>
+        <div class="contact-info-grid reveal" id="contactInfo"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about-col">
+          <a class="brand" href="#home" aria-label="Madar">
+            <img src="assets/img/logo-emblem.png" alt="Madar emblem" />
+            <span>Madar</span>
+          </a>
+          <p class="footer-about" data-i18n="footer.org">Madar Technology Organization</p>
+          <p class="footer-about" style="margin-top:.5rem" data-i18n="footer.tagline">Learn. Build. Collaborate. Impact.</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.navTitle">Quick Links</h4>
+          <nav class="footer-links" id="footerLinks" aria-label="Footer"></nav>
+        </div>
+        <div>
+          <h4 data-i18n="footer.socialTitle">Follow Us</h4>
+          <div class="footer-social" id="footerSocial"></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Madar Technology Organization. All rights reserved.</span>
+        <button class="icon-btn back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <div class="code" id="modalCode"></div>
+          <h3 id="modalTitle"></h3>
+          <div class="sub" id="modalSub"></div>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/data/config.js"></script>
+  <script src="assets/data/data.js"></script>
+  <script src="assets/data/i18n.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

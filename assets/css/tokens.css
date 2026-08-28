@@ -1,0 +1,100 @@
+/* =========================================================
+   Madar — Design Tokens
+   Palette derived from madar-logo.png (navy bg, purple ring, gold ring, white nodes)
+   ========================================================= */
+
+:root {
+  /* Brand (logo-derived) */
+  --brand-purple: #7b2cbf;
+  --brand-purple-bright: #9d4edd;
+  --brand-purple-deep: #5a189a;
+  --brand-violet: #b39ddb;
+  --brand-gold: #d4af37;
+  --brand-gold-bright: #e9c96a;
+
+  /* Dark theme (primary) */
+  --bg: #070b18;
+  --bg-2: #0a0f20;
+  --bg-elev: #0e1530;
+  --bg-elev-2: #141d40;
+  --bg-glass: rgba(20, 29, 64, 0.55);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #eef1f8;
+  --text-muted: #9aa6c4;
+  --text-dim: #6b779c;
+
+  --glow-purple: rgba(123, 44, 191, 0.35);
+  --glow-gold: rgba(212, 175, 55, 0.22);
+
+  --grad-brand: linear-gradient(135deg, #7b2cbf 0%, #9d4edd 45%, #d4af37 100%);
+  --grad-brand-soft: linear-gradient(135deg, rgba(123,44,191,0.18), rgba(212,175,55,0.12));
+
+  /* Typography */
+  --font-ar: 'IBM Plex Sans Arabic', 'Noto Kufi Arabic', 'Segoe UI', sans-serif;
+  --font-en: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Sora', 'Space Grotesk', 'Inter', sans-serif;
+
+  /* Fluid type scale */
+  --fs-xs: clamp(0.78rem, 0.74rem + 0.2vw, 0.85rem);
+  --fs-sm: clamp(0.88rem, 0.84rem + 0.2vw, 0.95rem);
+  --fs-base: clamp(0.98rem, 0.93rem + 0.3vw, 1.08rem);
+  --fs-md: clamp(1.1rem, 1.02rem + 0.4vw, 1.3rem);
+  --fs-lg: clamp(1.4rem, 1.2rem + 1vw, 2rem);
+  --fs-xl: clamp(2rem, 1.5rem + 2.4vw, 3.2rem);
+  --fs-2xl: clamp(2.6rem, 1.8rem + 3.6vw, 4.6rem);
+
+  /* Spacing & layout */
+  --maxw: 1200px;
+  --maxw-narrow: 860px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-sm: 10px;
+  --gap: clamp(1rem, 0.6rem + 1.6vw, 1.8rem);
+  --section-pad: clamp(3.5rem, 2.2rem + 5vw, 7rem);
+  --nav-h: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast: 0.18s;
+  --t: 0.32s;
+  --t-slow: 0.6s;
+
+  --shadow-card: 0 18px 50px -20px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px -8px var(--glow-purple);
+  --z-nav: 100;
+  --z-progress: 99;
+  --z-modal: 200;
+  --z-loader: 300;
+}
+
+/* Light theme (derived, professional, readable) */
+[data-theme='light'] {
+  --bg: #f6f7fb;
+  --bg-2: #eef1f8;
+  --bg-elev: #ffffff;
+  --bg-elev-2: #eef1f8;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --border: rgba(7, 11, 24, 0.1);
+  --border-strong: rgba(7, 11, 24, 0.18);
+
+  --text: #0e1530;
+  --text-muted: #4a5577;
+  --text-dim: #7e8aa8;
+
+  --glow-purple: rgba(123, 44, 191, 0.16);
+  --glow-gold: rgba(184, 144, 43, 0.18);
+
+  --brand-purple: #6a23a8;
+  --brand-purple-bright: #7b2cbf;
+  --brand-gold: #b8902b;
+  --brand-violet: #5a4b8a;
+
+  --grad-brand: linear-gradient(135deg, #6a23a8 0%, #7b2cbf 45%, #b8902b 100%);
+  --grad-brand-soft: linear-gradient(135deg, rgba(106,35,168,0.1), rgba(184,144,43,0.08));
+
+  --shadow-card: 0 18px 50px -22px rgba(20, 30, 70, 0.28);
+  --shadow-glow: 0 0 40px -10px var(--glow-purple);
+}
